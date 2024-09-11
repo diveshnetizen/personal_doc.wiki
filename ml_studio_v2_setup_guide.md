@@ -1,6 +1,3 @@
-Here is a more polished and professional version of your documentation for the ML Studio SDK:
-
----
 
 # ML Studio SDK Documentation
 
@@ -141,5 +138,3 @@ You can predict and deploy your model using a Python file or Jupyter Notebook.
 For further details, refer to the provided `ml_studio_docstring` documentation.
 
 ---
-
-Let me know if you need any further revisions!
