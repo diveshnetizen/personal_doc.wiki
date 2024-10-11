@@ -1,7 +1,6 @@
-
 ---
 
-**Release Version:** `v3`
+**Release Version:** `v3`  
 
 ### Key Changes:
 1. **Proc Tabulate (New Feature)**:
@@ -52,8 +51,15 @@
 9. **Gradient Boost Issue Fix**:
    - Fixed an issue with Gradient Boost not working properly on multilabel data. It now supports multilabel data.
 
+10. **Docstring Updates**:
+    - Updated docstrings regarding job names and optional input variable availability.
+
 ### Enhancements:
 - Even data distribution in updated Split Job.
+
+### Upcoming Tasks:
+- **Correlation Matrix for Big Data**: To be implemented in data profiling. Needs further discussion due to time complexity, especially with a large number of columns (e.g., 5000 columns).
+- **Custom Threshold for Classification Models**: Will allow passing a threshold for classification predictions (default is 0.5 in scikit-learn). This feature will be included in the next release.
 
 ### Deployment Notes:
 - Ensure that the API key is set as an environment variable before using the SDK.
