@@ -1,3 +1,4 @@
+
 ---
 
 **Release Version:** `v3`
@@ -38,6 +39,18 @@
    - Models can now be used directly with preprocessed data without needing other jobs.
    - Users can pass only training data, and validation/test data are optional.
    - Model evaluation can be run later for test data if needed (mandatory for generating Model Card or Prediction Card).
+
+6. **Random State in Model**:
+   - Updated the model to accept `random_state` as an input variable. The default value is 42, but users can provide their own value.
+
+7. **Process Manager**:
+   - Created a Process Manager to track and manage running tasks. Users can view running tasks, terminate long-running tasks, and be notified about task state (running, success, failure) when re-running tasks after closing and reopening the application.
+
+8. **UI for API Key Generation**:
+   - Created a UI for generating API keys, restricted to SuperUser access. Full access will be available post-deployment.
+
+9. **Gradient Boost Issue Fix**:
+   - Fixed an issue with Gradient Boost not working properly on multilabel data. It now supports multilabel data.
 
 ### Enhancements:
 - Even data distribution in updated Split Job.
